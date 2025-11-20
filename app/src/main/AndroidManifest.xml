@@ -201,7 +201,7 @@
         -->
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyDZIirC-1TmdVKezZY0YgsFfv6LkvaaiqE" />
+            android:value="" />
 
         <activity
             android:name=".Live_loc"
