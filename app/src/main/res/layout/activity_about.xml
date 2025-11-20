@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".About">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+   <LinearLayout
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:orientation="vertical"
+       >
+       <TextView
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:text="About us"
+           android:fontFamily="sans-serif-condensed-light"
+           android:textStyle="bold"
+           android:layout_marginLeft="20dp"
+           android:layout_marginTop="30dp"
+           android:textColor="@color/black"
+           android:textSize="18sp"
+           />
+       <TextView
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:fontFamily="sans-serif-condensed-light"
+           android:padding="@dimen/_20sdp"
+           android:textColor="@color/black"
+           android:text="To meet the public transport requirement Aurangabad Municipal Corporation General Assembly vide Resolution No. 91 dated 19.09.2018 has resolved the formation of special purpose company to start city Bus services in Aurangabad, under the initiative CityConnect is committed to provide Safe, Sustainable and Reliable public transport which will meet the short term and long-term transport needs of the Aurangabad city."
+           />
+       <TextView
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:paddingLeft="@dimen/_20sdp"
+           android:paddingRight="@dimen/_20sdp"
+           android:fontFamily="sans-serif-condensed-light"
+           android:textColor="@color/black"
+           android:text="Through the use of Intelligent Transit Management System (ITMS), people will get improved services like Real-time Passenger Information for routes, bus live location, bus stop information etc. Online Tickets And Passes, Payment through Smart Card, SOS, CCTV surveillance inside the bus, In-Bus Passenger Announcement that will announce the Current Stop and Next Stop."
+           />
+
+       <TextView
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:text="Contact Us"
+           android:paddingLeft="@dimen/_20sdp"
+           android:layout_marginTop="20dp"
+           android:fontFamily="sans-serif-condensed-light"
+           android:textSize="16sp"
+           android:textStyle="bold"
+           android:textColor="@color/black"
+           />
+       <TextView
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:fontFamily="sans-serif-condensed-light"
+           android:text="Auranagabad Parivahan Limited"
+           android:paddingLeft="@dimen/_20sdp"
+           android:textColor="@color/black"
+           />
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:orientation="horizontal"
+           >
+           <ImageView
+               android:layout_width="60dp"
+               android:layout_height="100dp"
+               android:layout_marginLeft="30dp"
+
+               android:src="@drawable/ic_baseline_location_on_24"
+               />
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:text="CityConnect Organization\nCidco N-12,Aurangabad."
+               android:textColor="@color/black"
+               android:fontFamily="sans-serif-condensed-light"
+               android:paddingTop="@dimen/_25sdp"/>
+
+       </LinearLayout>
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:orientation="horizontal"
+           >
+           <ImageView
+               android:layout_width="60dp"
+               android:layout_height="100dp"
+               android:layout_marginLeft="30dp"
+
+               android:src="@drawable/ic_baseline_call_24"
+               />
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:textColor="@color/black"
+               android:paddingTop="@dimen/_35sdp"
+               android:fontFamily="sans-serif-condensed-light"
+               android:text="@string/helpline_no1"
+             />
+
+       </LinearLayout>
+
+   </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,101 @@
+<!-- register_slider.xml -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <ImageView
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/busicon"
+            android:layout_gravity="center"
+            android:layout_centerInParent="true" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Driver Registration"
+            android:textSize="24sp"
+            android:textColor="?android:textColorPrimary"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Driver Name -->
+        <EditText
+            android:id="@+id/drivername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/identity"
+            android:hint="Driver Name"
+            android:inputType="text"
+            android:padding="15dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/circular_border"/>
+
+        <!-- Driver ID -->
+
+        <!-- Set Password -->
+        <EditText
+            android:id="@+id/driverId"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/circular_border"
+            android:drawableLeft="@drawable/bussvg"
+            android:hint="Driver ID"
+            android:inputType="text"
+            android:padding="15dp" />
+
+        <EditText
+            android:id="@+id/secretpin"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/circular_border"
+            android:drawableLeft="@drawable/security"
+            android:hint="Secret Pin"
+            android:inputType="text"
+            android:padding="15dp" />
+
+        <EditText
+            android:drawableLeft="@drawable/ic_baseline_key_24"
+            android:id="@+id/setpassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Set Password"
+            android:inputType="textPassword"
+            android:padding="15dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/circular_border"/>
+
+        <!-- Confirm Password -->
+        <EditText
+            android:drawableLeft="@drawable/ic_baseline_key_24"
+            android:id="@+id/confirmpassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Confirm Password"
+            android:inputType="textPassword"
+            android:padding="15dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/circular_border"/>
+
+        <!-- Register Button -->
+        <Button
+            android:id="@+id/register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Register"
+            android:background="@drawable/circular_button"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

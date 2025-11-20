@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name"><b>सिटीकनेक्ट</b></string>
+    <string name="helpline_no1">९९२१४०८२०१</string>
+    <string name="helpline_no2">९१७५१२२८१८</string>
+    <string name="Terms">नियम और शर्तें</string>
+    <string name="police">पुलिस-</string>
+    <string name="FullName">नाम</string>
+    <string name="mobno">मोबाइल नंबर</string>
+    <string name="languages">बोली</string>
+    <string name="my_location">मेरा स्थान</string>
+    <string name="routes">मार्गों</string>
+    <string name="schedule">अनुसूची</string>
+    <string name="help_center">सहायता केंद्र</string>
+    <string name="complaint_box">शिकायत पेटी</string>
+    <string name="suggestions">सुझाव</string>
+    <string name="welcome_to_chh_sambhajinagar"><b>छ.संभाजीनगर में आपका स्वागत है!</b></string>
+    <string name="let_s_start_your_journey">आइए, अपनी यात्रा शुरू करें...</string>
+    <string name="full_name">पूरा नाम</string>
+    <string name="mobile">मोबाइल</string>
+    <string name="email_id">ई-मेल आयडी</string>
+    <string name="complaint">शिकायत</string>
+    <string name="submit">सबमिट</string>
+    <string name="suggestion_box">सुझाव बॉक्स</string>
+    <string name="home">"होम "</string>
+    <string name="language">"भाषा"</string>
+    <string name="emergency">आपातकाल</string>
+    <string name="share">शेयर करे</string>
+    <string name="announcements">घोषणाएं</string>
+    <string name="terms_and_conditions">नियम और शर्तें</string>
+    <string name="about">के बारे में</string>
+    <string name="helpline_numbers">हेल्पलाइन नंबर</string>
+    <string name="customer_care_offerings">ग्राहक सेवा की पेशकश</string>
+    <string name="customer_cc">ग्राहक सेवा से सहायता की पेशकश के साथ अपने बस सेवा अनुभव को बेहतर बनाएं।</string>
+    <string name="search_routes">मार्ग खोजिये</string>
+    <string name="ambulance">एम्बुलेंस-</string>
+    <string name="_100">१००</string>
+    <string name="_108">१०८</string>
+    <string name="all_announcements">सभी घोषणाएँ</string>
+    <string name="no_accouncements">कोई साजो-सामान नहीं</string>
+    <string name="tourism_text">"छ.संभाजीनगर में घूमने योग्य स्थान"</string>
+</resources>

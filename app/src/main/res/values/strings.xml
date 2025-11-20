@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name"><b>CityConnect</b></string>
+    <string name="opendraw">Open drawer</string>
+    <string name="clodedraw">Close drawer</string>
+    <string name="title_activity_live_loc">Live_loc</string>
+    <string name="helpline_no1">9921408201</string>
+    <string name="helpline_no2">9175122818</string>
+    <string name="Terms">Terms And Conditions</string>
+
+    <string name="FullName">Name</string>
+    <string name="mobno">Mobile number</string>
+    <string name="_108">108</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="languages">Languages</string>
+    <string name="my_location">My Location</string>
+    <string name="routes">Routes</string>
+    <string name="schedule">Schedule</string>
+    <string name="help_center">Help Center</string>
+    <string name="complaint_box">Complaint Box</string>
+    <string name="suggestions">Suggestions</string>
+    <string name="welcome_to_chh_sambhajinagar">Welcome To Chh.SambhajiNagar!</string>
+    <string name="let_s_start_your_journey">Let\'s, Start Your Journey...</string>
+    <string name="full_name">Full Name</string>
+    <string name="mobile">Mobile</string>
+    <string name="email_id">Email Id</string>
+    <string name="complaint">Complaint</string>
+    <string name="submit">Submit</string>
+    <string name="suggestion_box">Suggestion Box</string>
+    <string name="home">Home</string>
+    <string name="language">Language</string>
+    <string name="emergency">Emergency</string>
+    <string name="share">Share</string>
+    <string name="announcements">Announcements</string>
+    <string name="terms_and_conditions">Terms and Conditions</string>
+    <string name="about">About</string>
+    <string name="helpline_numbers">Helpline Numbers</string>
+    <string name="customer_care_offerings">Customer care offerings</string>
+    <string name="customer_cc">Improve your Bus Service   experience with a support offering   from the customer care.</string>
+    <string name="search_routes">Search routes</string>
+    <string name="police">Police-</string>
+    <string name="ambulance">Ambulance-</string>
+    <string name="_100">100</string>
+    <string name="all_announcements">All Announcements</string>
+    <string name="no_accouncements">No Accouncements</string>
+    <string name="tourism_text">Places to be visit in Chh.Sambhajinagar</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+
+    <string name="select_route_prompt">Select Route</string>
+    <string name="select_time_prompt">Select Time</string>
+    <string name="select_trip_status_prompt">Select Trip Status</string>
+
+</resources>

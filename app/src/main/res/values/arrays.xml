@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="your_route_array">
+        <item>Route 1</item>
+        <item>Route 2</item>
+        <!-- Add more routes as needed -->
+    </string-array>
+
+    <string-array name="your_time_array">
+        <item>8:00 AM</item>
+        <item>10:00 AM</item>
+        <!-- Add more times as needed -->
+    </string-array>
+
+    <string-array name="trip_status_array">
+        <item>Arrived</item>
+        <item>Unavailable</item>
+        <item>Cancelled</item>
+        <!-- Add more trip statuses as needed -->
+    </string-array>
+
+</resources>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "763035771842",
+    "project_id": "loginregister-64a32",
+    "storage_bucket": "loginregister-64a32.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:763035771842:android:10f805de89ba92fbc9ec5b",
+        "android_client_info": {
+          "package_name": "com.example.cityconnect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "763035771842-60elugrs68nmds41jj9qetd618bhfeem.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cityconnect",
+            "certificate_hash": "acf0e72ab564425009b09ff01b734206fde31c31"
+          }
+        },
+        {
+          "client_id": "763035771842-blc61q3nard9viqjbqbrijaa3i9d313u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUficgpXJQy4Vlook9JvnQid2FTdPdBNw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "763035771842-blc61q3nard9viqjbqbrijaa3i9d313u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/backImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/circular_border"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="16dp"
+        android:src="@drawable/back_arrow" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card"
+        android:layout_width="match_parent"
+        android:background="@drawable/border"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="150dp"
+        app:cardCornerRadius="8dp">
+
+        <LinearLayout
+            android:background="@drawable/border"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Heading -->
+
+            <TextView
+                android:id="@+id/headingtrip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="16dp"
+                android:text="Select Trip"
+                android:textColor="?android:textColorPrimary"
+                android:textSize="20sp" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="16dp"
+                android:src="@drawable/busicon" />
+
+            <TextView
+                android:id="@+id/driverNameTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/identity"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text=""
+                android:textColor="?android:textColorPrimary"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/driverIdTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/bussvg"
+                android:layout_gravity="start"
+                android:layout_marginBottom="24dp"
+                android:text=""
+                android:textColor="?android:textColorSecondary"
+                android:textSize="16sp" />
+
+            <!-- Select Route -->
+            <Spinner
+                android:id="@+id/selectRouteSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/your_route_array"
+                android:prompt="@string/select_route_prompt" />
+
+            <Spinner
+                android:id="@+id/selectTimeSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/your_time_array"
+                android:prompt="@string/select_time_prompt" />
+
+            <Spinner
+                android:id="@+id/tripStatusSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/trip_status_array"
+                android:prompt="@string/select_trip_status_prompt" />
+
+            <!-- Enter Bus Number -->
+            <EditText
+                android:id="@+id/busNumberEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="Enter Bus Number"
+                android:inputType="text" />
+
+            <!-- Confirm Trip Button -->
+            <Button
+                android:id="@+id/confirmTripButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Confirm Trip" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="@dimen/_5sdp"
+    tools:context=".Emergency">
+
+    <TextView
+        android:layout_marginBottom="@dimen/_20sdp"
+        android:fontFamily="sans-serif-condensed-light"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:text="@string/emergency"
+        android:textStyle="bold"
+        android:textSize="18.0dip"
+        android:textColor="@color/black"
+        android:layout_weight="1.0"/>
+    <LinearLayout
+
+        android:layout_marginTop="@dimen/_5sdp"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:background="@drawable/background"
+        android:padding="@dimen/_8sdp"
+        android:layout_marginBottom="@dimen/_5sdp"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:fontFamily="sans-serif-condensed-light"
+            android:text="@string/police"
+            android:gravity="center"
+            android:textSize="18.0dip"
+            android:textColor="@color/black"
+            android:layout_gravity="center_vertical"
+            />
+        <TextView
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:id="@+id/call3"
+            android:textSize="18.0dip"
+            android:fontFamily="sans-serif-condensed-light"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_gravity="center_vertical"
+            android:layout_weight="1.0"
+            android:text="@string/_100"/>
+        <ImageView
+            android:layout_width="@dimen/_40sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:id="@+id/img3"
+            android:clickable="true"
+            android:padding="@dimen/_10sdp"
+            android:src="@drawable/ic_baseline_call_24"/>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:background="@drawable/background"
+        android:padding="@dimen/_8sdp"
+        android:layout_marginBottom="@dimen/_5sdp"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="@string/ambulance"
+            android:gravity="center"
+            android:fontFamily="sans-serif-condensed-light"
+            android:textSize="18.0dip"
+            android:textColor="@color/black"
+            android:layout_gravity="center_vertical"
+            />
+        <TextView
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:textSize="18.0dip"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-condensed-light"
+            android:id="@+id/call4"
+            android:textColor="@color/black"
+            android:layout_gravity="center_vertical"
+            android:layout_weight="1.0"
+            android:text="@string/_108"/>
+        <ImageView
+            android:layout_width="@dimen/_40sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:clickable="true"
+            android:padding="@dimen/_10sdp"
+            android:id="@+id/img4"
+            android:src="@drawable/ic_baseline_call_24"/>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="544dp"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/helplineimg"
+            android:layout_width="wrap_content"
+            android:layout_height="300dp"
+            android:src="@drawable/emergency" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:text="@string/customer_care_offerings"
+            android:fontFamily="sans-serif-condensed-light"
+            android:textAlignment="center"
+
+            android:textColor="@color/black"
+            android:textSize="@dimen/_20sdp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/customer_cc"
+            android:fontFamily="sans-serif-condensed-light"
+            android:textAlignment="center"
+            android:textColor="#6C6A6A" />
+
+
+    </LinearLayout>
+</LinearLayout>
+
+
+

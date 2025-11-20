@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name"><b>सिटीकनेक्ट</b></string>
+    <string name="helpline_no1">९९२१४०८२०१</string>
+    <string name="helpline_no2">९१७५१२२८१८</string>
+    <string name="Terms">नियम आणि अटी</string>
+    <string name="police">"पोलीस- "</string>
+    <string name="FullName">नाव</string>
+    <string name="mobno">मोबाईल नंबर</string>
+    <string name="languages">भाषा</string>
+    <string name="my_location">माझे स्थान</string>
+    <string name="routes">मार्ग</string>
+    <string name="schedule">वेळापत्रक</string>
+    <string name="help_center">मदत केंद्र</string>
+    <string name="complaint_box">तक्रार पेटी</string>
+    <string name="suggestions">सूचना</string>
+    <string name="welcome_to_chh_sambhajinagar"><b>छ.संभाजीनगर मध्ये आपले स्वागत आहे!</b></string>
+    <string name="let_s_start_your_journey">चला, आपला प्रवास सुरू करूया...</string>
+    <string name="full_name">पूर्ण नाव</string>
+    <string name="mobile">मोबाईल</string>
+    <string name="email_id">ई-मेल आयडी</string>
+    <string name="complaint">तक्रार</string>
+    <string name="submit">सबमिट</string>
+    <string name="suggestion_box">सूचना पेटी</string>
+    <string name="home">मुख्यपृष्ठ</string>
+    <string name="language">"भाषा"</string>
+    <string name="emergency">आणीबाणी</string>
+    <string name="share">शेअर करा</string>
+    <string name="announcements">घोषणा</string>
+    <string name="terms_and_conditions">नियम आणि अटी</string>
+    <string name="about">बद्दल</string>
+    <string name="helpline_numbers">हेल्पलाइन क्रमांक</string>
+    <string name="customer_care_offerings">ग्राहक सेवा ऑफर</string>
+    <string name="customer_cc">कस्टमर केअरच्या सपोर्टसह तुमचा बस सेवेचा अनुभव सुधारा</string>
+    <string name="search_routes">मार्ग शोधा</string>
+    <string name="ambulance">रुग्णवाहिका-</string>
+    <string name="_100">१००</string>
+    <string name="_108">१०८</string>
+    <string name="all_announcements">सर्व घोषणा</string>
+    <string name="no_accouncements">कोणतेही सूचक नाहीत</string>
+    <string name="tourism_text">"छ.संभाजीनगर मध्ये पाहण्यासारखी ठिकाणे"</string>
+</resources>

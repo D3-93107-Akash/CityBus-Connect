@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:id="@+id/test"
+    android:layout_height="wrap_content"
+     android:background="@drawable/dialog_background"
+    android:orientation="vertical"
+    android:padding="60dp"
+    >
+
+   <LinearLayout
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:orientation="vertical"
+       >
+       <ImageView
+           android:layout_width="48dp"
+           android:layout_height="48dp"
+           android:src="@drawable/languages"
+           android:layout_gravity="center"
+           android:layout_marginBottom="16dp" />
+
+       <TextView
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:text="Choose Language"
+           android:textSize="15sp"
+           android:fontFamily="sans-serif-condensed-light"
+           android:textColor="@android:color/black"
+           android:textStyle="bold"
+           android:layout_gravity="center"
+           android:layout_marginBottom="16dp"
+           android:id="@+id/dialogTitle"/>
+
+       <RadioGroup
+           android:id="@+id/radioGroup"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:orientation="vertical">
+
+           <RadioButton
+               android:id="@+id/radioEnglish"
+               android:layout_width="match_parent"
+               android:background="@drawable/border"
+               android:foreground="?android:attr/selectableItemBackground"
+               android:layout_height="wrap_content"
+               android:fontFamily="sans-serif-condensed-light"
+               android:text="English"/>
+
+           <RadioButton
+               android:id="@+id/radioMarathi"
+               android:layout_width="match_parent"
+               android:fontFamily="sans-serif-condensed-light"
+               android:layout_marginTop="10dp"
+               android:foreground="?android:attr/selectableItemBackground"
+               android:background="@drawable/border"
+               android:layout_height="wrap_content"
+               android:text="मराठी"/>
+
+           <RadioButton
+               android:id="@+id/radioHindi"
+               android:layout_width="match_parent"
+               android:fontFamily="sans-serif-condensed-light"
+               android:layout_height="wrap_content"
+               android:foreground="?android:attr/selectableItemBackground"
+               android:background="@drawable/border"
+               android:layout_marginTop="10dp"
+               android:text="हिंदी"/>
+       </RadioGroup>
+   </LinearLayout>
+
+</LinearLayout>
